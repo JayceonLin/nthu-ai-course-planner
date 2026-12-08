@@ -1,0 +1,210 @@
+{
+  "label": "repeat3",
+  "time": "2026-12-01T11:09:52",
+  "base_url": "http://127.0.0.1:8080",
+  "server": {
+    "model_path": "E:\\生成式AI期末\\models\\models--ggml-org--Qwen3.6-35B-A3B-GGUF\\snapshots\\52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a\\Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "build_info": "b12859-aa631e031",
+    "modalities": {
+      "vision": true,
+      "video": true,
+      "audio": false
+    },
+    "chat_template_caps": {
+      "supports_object_arguments": true,
+      "supports_parallel_tool_calls": true,
+      "supports_preserve_reasoning": true,
+      "supports_reasoning_effort": false,
+      "supports_string_content": true,
+      "supports_system_role": true,
+      "supports_tool_calls": true,
+      "supports_tools": true,
+      "supports_typed_content": true,
+      "reasoning_effort_levels": [],
+      "reasoning_effort_rejected": []
+    }
+  },
+  "n_ctx": 32768,
+  "verdict": {
+    "thinking_tested": true,
+    "gen_tps": 32.176638042256336,
+    "prompt_tps": 770.8927806876536,
+    "thinking_off_method": "chat_template_kwargs",
+    "scheduler_call_mode": "one_stage",
+    "scheduler_seconds": 146.05804849998094,
+    "first_try_violations": {}
+  },
+  "results": {
+    "speed_short": {
+      "ok": true,
+      "seconds": 6.457125099957921,
+      "metrics": {
+        "prompt_tokens": 50,
+        "gen_tokens": 177,
+        "prompt_tps": 56.47114098810944,
+        "gen_tps": 32.176638042256336
+      },
+      "detail": "生成 177 tokens，32.2 tok/s",
+      "content": "大四下學期是大學生涯的最後階段，選課策略應以「順利畢業」與「銜接未來」為核心。首先，務必核對畢業學分需求，確認是否已修滿專業必修、選修及通識學分，避免因缺分延畢。其次，考量論文或專題進度，若需大量時間撰寫，建議減少課業負擔或選擇學分數較低的課程。\n\n此外，若計畫研究所深造，可適度選讀相關進階課程以提升專業深度；若準備就業，則可優先選擇對面試或實習有助益的實用型課程。最後，留意課程時間是否與畢業典禮或校外考試衝突，並提前確認選課系統開放時間，以免因額滿而影響整體規劃。保持彈性，平衡學業與職涯準備至關重要。"
+    },
+    "speed_long": {
+      "ok": true,
+      "seconds": 6.352446699980646,
+      "metrics": {
+        "prompt_tokens": 4811,
+        "gen_tokens": 2,
+        "prompt_tps": 770.8927806876536,
+        "gen_tps": 29.024206187960758
+      },
+      "detail": "讀入 4811 tokens，771 tok/s，總共 6.4 秒",
+      "content": "6"
+    },
+    "thinking": {
+      "ok": true,
+      "seconds": 34.103401500033215,
+      "detail": "開：推理 3386 字、33 秒；關：1 秒；關閉方式：chat_template_kwargs",
+      "thinking_off_method": "chat_template_kwargs",
+      "on": {
+        "content": "清大時間碼 T3T4 代表星期二的第3、4節。",
+        "reasoning_chars": 3386
+      },
+      "off": {
+        "content": "清大時間碼 T3T4 代表週一至週五的第 3 至第 4 節課。"
+      }
+    },
+    "json_thinking": {
+      "seconds": 146.05804849998094,
+      "metrics": {
+        "prompt_tokens": 750,
+        "gen_tokens": 4973,
+        "prompt_tps": 275.7240421438684,
+        "gen_tps": 34.692478633651106
+      },
+      "finish_reason": "stop",
+      "thought": true,
+      "reasoning_chars": 9934,
+      "valid": true,
+      "plans": {
+        "A": [
+          "11520IEEM220100",
+          "11520IEEM230000",
+          "11520IEEM360000",
+          "11520IEEM410000"
+        ],
+        "B": [
+          "11520IEEM350101",
+          "11520IEEM360000",
+          "11520STAT310000",
+          "11520IEEM410000"
+        ],
+        "C": [
+          "11520IEEM220100",
+          "11520IEEM360000",
+          "11520EECS100100",
+          "11520IEEM410000"
+        ]
+      },
+      "violations": {},
+      "violation_messages": [],
+      "content": "{\"plans\": [{\"plan_id\": \"A\", \"course_ids\": [\"11520IEEM220100\", \"11520IEEM230000\", \"11520IEEM360000\", \"11520IEEM410000\"], \"reasons\": [{\"course_id\": \"11520IEEM220100\", \"reason\": \"補修作業研究以完成進階排程的先修門檻，完善專業知識鏈。\"}, {\"course_id\": \"11520IEEM230000\", \"reason\": \"重修工程統計確保數據分析基礎不中斷，提升未來運籌建模能力。\"}, {\"course_id\": \"11520IEEM360000\", \"reason\": \"修習最佳化方法滿足微積分先修條件，強化系統決策與數學推演實力。\"}, {\"course_id\": \"11520IEEM410000\", \"reason\": \"利用無固定時間特性彈性安排專題進度，累積實務研究經驗。\"}], \"tradeoff\": \"以修滿核心專業與先修課程為主，捨棄跨領域選修，確保學業基礎穩固且每週課時分布均勻。\"}, {\"plan_id\": \"B\", \"course_ids\": [\"11520IEEM350101\", \"11520IEEM360000\", \"11520STAT310000\", \"11520IEEM410000\"], \"reasons\": [{\"course_id\": \"11520IEEM350101\", \"reason\": \"選修機器學習導論結合工業工程背景，拓展AI應用與預測建模技能。\"}, {\"course_id\": \"11520IEEM360000\", \"reason\": \"搭配最佳化方法深化數學建模能力，為後續產線優化課程鋪路。\"}, {\"course_id\": \"11520STAT310000\", \"reason\": \"修習資料探勘補強大數據處理技術，提升商業洞察與趨勢分析能力。\"}, {\"course_id\": \"11520IEEM410000\", \"reason\": \"搭配彈性時間專題研究，平衡高強度數據課程的學習負荷。\"}], \"tradeoff\": \"側重跨領域技術與數據分析課程，捨棄傳統運籌先修課，適合想強化數位轉型與AI應用能力的學生。\"}, {\"plan_id\": \"C\", \"course_ids\": [\"11520IEEM220100\", \"11520IEEM360000\", \"11520EECS100100\", \"11520IEEM410000\"], \"reasons\": [{\"course_id\": \"11520IEEM220100\", \"reason\": \"補修作業研究完成先修門檻，確保未來能銜接進階排程課程。\"}, {\"course_id\": \"11520IEEM360000\", \"reason\": \"修習最佳化方法鞏固數學推演與系統優化核心能力。\"}, {\"course_id\": \"11520EECS100100\", \"reason\": \"補強計算機程式設計基礎，提升自動化建模與程式開發實作能力。\"}, {\"course_id\": \"11520IEEM410000\", \"reason\": \"利用無固定時間特性，彈性銜接專題製作與程式實作進度。\"}], \"tradeoff\": \"著重程式實作與運籌基礎的雙軌並進，捨棄數據分析選修，適合想強化程式開發與系統實作能力的學生。\"}]}",
+      "reasoning_head": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n    *   **Role:** University Course Scheduling Assistant\n    *   **Task:** Generate 3 course schedule options (A, B, C) based on student data from a candidate list.\n    *   **Rules:**\n        1.  Use exact course codes from the candidate list.\n        2.  No time conflicts within a single option.\n        3.  Exclude already passed courses. Exclude courses whose prerequisites are not passed.\n        4.  Total credits per option: 9–15 credits.\n        5.  Strictly follow student constraints (Friday no class).\n        6.  Three options must have different trade-offs, not nearly identical.\n        7.  Each course gets a one-sentence reason. Each option gets a one-sentence trade-off explanation.\n    *   **Student Info:**\n        *   Major: Industrial Engineering and Engineering Management (IEEM)\n        *   Entry Year: 112 (Academic Year 112)\n        *   Target Semester: 115 Academic Year, Semester 2\n        *   Passed: MATH1010 (微積分一), IEEM1010 (工業工程導論)\n        *   Retake allowed: IEEM2300 (工程統計) - previously failed\n        *   Prerequisites:\n            *   IEEM3600 (最佳化方法) requires MATH1010 (Passed) -> OK\n            *   IEEM4200 (進階排程) requires IEEM2201 (作業研究) -> Not passed yet (candidate list has IEEM2201, so it's available to take)\n        *   Repeatable: IEEM4100 (專題研究)\n        *   Hard Constraint: No classes on Friday (週五整天不排課)\n        *   Credit Range: 9–15 credits\n    *   **Candidate Courses:**\n        1. 11520IEEM220100｜作業研究｜3 學分｜T3T4R4（週二 3-4、週四 4）\n        2. 11520IEEM230000｜工程統計｜3 學分｜M3M4W4（週一 3-4、週三 4）\n        3. 11520IEEM350101｜機器學習導論｜3 學分｜T4R3R4（週二 4、週四 3-4）\n        4. 11520IEEM350102｜機器學習導論｜3 學分｜F2F3F4（週五 2-4） -> *Conflict with Friday constraint*\n        5. 11520IEEM360000｜最佳化方法｜3 學分｜W5W6W7（週三 5-7）\n        6. 11520IEEM420000｜進階排程｜3 學分｜R7R8R9（週四 7-9）\n        7. 11520STAT310000｜資料探勘｜3 學分｜M7M8M9（週一 7-9）\n        8. 11520GENE110000｜科技與社會｜2 學分｜F7F8（週五 7-8） -> *Conflict with Friday constraint*\n        9. 1",
+      "ok": true,
+      "detail": "146 秒，推理 9934 字；程式檢查：沒有違規"
+    },
+    "json_plain": {
+      "seconds": 38.00718989997404,
+      "metrics": {
+        "prompt_tokens": 6,
+        "gen_tokens": 1295,
+        "prompt_tps": 31.793975041729592,
+        "gen_tps": 34.279136385107186
+      },
+      "finish_reason": "stop",
+      "thought": false,
+      "reasoning_chars": 0,
+      "valid": true,
+      "plans": {
+        "A": [
+          "11520IEEM360000",
+          "11520IEEM230000",
+          "11520STAT310000",
+          "11520GENE110000"
+        ],
+        "B": [
+          "11520IEEM220100",
+          "11520IEEM350101",
+          "11520IEEM420000",
+          "11520IEEM410000"
+        ],
+        "C": [
+          "11520EECS100100",
+          "11520IEEM350101",
+          "11520IEEM360000",
+          "11520IEEM410000"
+        ]
+      },
+      "violations": {
+        "TIME_CONFLICT": 1,
+        "PREREQ_MISSING": 1,
+        "HARD_CONSTRAINT": 1
+      },
+      "violation_messages": [
+        "[HARD_CONSTRAINT] 方案 A：科技與社會 [11520GENE110000]（週五 7-8）排在週五，但你希望週五整天空出來（你說：「週五要打工」），請換掉。",
+        "[TIME_CONFLICT] 方案 B：作業研究 [11520IEEM220100]（週二 3-4、週四 4）與 機器學習導論 [11520IEEM350101]（週二 4、週四 3-4）在 週二 4、週四 4 衝堂，請換掉其中一門。",
+        "[PREREQ_MISSING] 方案 B：進階排程 [11520IEEM420000] 需要先修過 作業研究（IEEM2201），你還沒有及格紀錄，請換掉。"
+      ],
+      "content": "{\n  \"plans\": [\n    {\n      \"plan_id\": \"A\",\n      \"course_ids\": [\n        \"11520IEEM360000\",\n        \"11520IEEM230000\",\n        \"11520STAT310000\",\n        \"11520GENE110000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520IEEM360000\",\n          \"reason\": \"最佳化方法為核心專業課，需修習以符合學程進度，且時間安排在週三下午，避開學生週五打工的限制。\"\n        },\n        {\n          \"course_id\": \"11520IEEM230000\",\n          \"reason\": \"學生曾修未過，選擇重修工程統計以補足學分並強化統計基礎，時間在週一與週三，與最佳化方法無衝突。\"\n        },\n        {\n          \"course_id\": \"11520STAT310000\",\n          \"reason\": \"資料探勘為高年級選修，時間在週一晚間，與白天課程完全錯開，適合利用晚上時間學習。\"\n        },\n        {\n          \"course_id\": \"11520GENE110000\",\n          \"reason\": \"科技與社會為通識課程，雖然在週五上課，但時間為晚上 7-8 點，避開學生週五白天打工時段。\"\n        }\n      ],\n      \"tradeoff\": \"此方案側重於「補修落科」與「核心專業」，犧牲了週五晚上的通識課時間，但確保了必修與重修課程的完成，適合急需修滿學分或補救學業的學生。\"\n    },\n    {\n      \"plan_id\": \"B\",\n      \"course_ids\": [\n        \"11520IEEM220100\",\n        \"11520IEEM350101\",\n        \"11520IEEM420000\",\n        \"11520IEEM410000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520IEEM220100\",\n          \"reason\": \"作業研究是進階排程的先修課，必須先修習此課程，時間在週二與週四白天，為後續進階課程鋪路。\"\n        },\n        {\n          \"course_id\": \"11520IEEM350101\",\n          \"reason\": \"選擇週二、四的機器學習導論班次，避開週五，並與作業研究時間錯開，符合學生對週五不排課的硬性限制。\"\n        },\n        {\n          \"course_id\": \"11520IEEM420000\",\n          \"reason\": \"進階排程為專業選修，時間在週四晚上，與白天的作業研究及機器學習無衝突，可銜接先修課程。\"\n        },\n        {\n          \"course_id\": \"11520IEEM410000\",\n          \"reason\": \"專題研究無固定時間，可靈活安排，作為學期總結性課程，不佔用固定時段，增加排課彈性。\"\n        }\n      ],\n      \"tradeoff\": \"此方案側重於「專業進階」與「時間彈性」，完全避開週五白天，並利用無固定時間的專題研究填補空檔，適合希望專注於專業領域深化且希望週五全天自由的學生。\"\n    },\n    {\n      \"plan_id\": \"C\",\n      \"course_ids\": [\n        \"11520EECS100100\",\n        \"11520IEEM350101\",\n        \"11520IEEM360000\",\n        \"11520IEEM410000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520EECS100100\",\n          \"reason\": \"計算機程式設計為實用技能課程，時間在週二與週四晚上，與白天課程無衝突，適合補充程式能力。\"\n        },\n        {\n          \"course_id\": \"11520IEEM350101\",\n          \"reason\": \"機器學習導論（週二、四班）與程式設計課程時間相近但不同節次，可形成連貫的學習主題，且避開週五。\"\n        },\n        {\n          \"course_id\": \"11520IEEM360000\",\n          \"reason\": \"最佳化方法安排在週三下午，與週二、四的課程錯開，確保學生每週有完整的休息日，避免過度密集。\"\n        },\n        {\n          \"course_id\": \"11520IEEM410000\",\n          \"reason\": \"專題研究無固定時間，作為學分補充，不增加固定時段壓力，讓學生能專注於白天與晚上的專業課程。\"\n        }\n      ],\n      \"tradeoff\": \"此方案側重於「技能整合」與「週休平衡」，將課程分散在週二至週四，讓週五整天完全空出打工，並透過無固定時間的專題研究減少排課壓力，適合打工族學生。\"\n    }\n  ]\n}",
+      "reasoning_head": "",
+      "ok": true,
+      "detail": "38 秒，推理 0 字；程式檢查：TIME_CONFLICT×1、PREREQ_MISSING×1、HARD_CONSTRAINT×1"
+    },
+    "two_stage": {
+      "seconds": 191.75064429995837,
+      "stage_seconds": [
+        154.42705499997828,
+        37.323589299980085
+      ],
+      "thought": true,
+      "valid": true,
+      "plans": {
+        "A": [
+          "11520IEEM220100",
+          "11520IEEM230000",
+          "11520IEEM360000",
+          "11520IEEM410000"
+        ],
+        "B": [
+          "11520IEEM350101",
+          "11520STAT310000",
+          "11520EECS100100",
+          "11520IEEM410000"
+        ],
+        "C": [
+          "11520IEEM230000",
+          "11520IEEM360000",
+          "11520STAT310000",
+          "11520IEEM410000"
+        ]
+      },
+      "violations": {},
+      "violation_messages": [],
+      "content": "{\n  \"plans\": [\n    {\n      \"plan_id\": \"A\",\n      \"course_ids\": [\n        \"11520IEEM220100\",\n        \"11520IEEM230000\",\n        \"11520IEEM360000\",\n        \"11520IEEM410000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520IEEM220100\",\n          \"reason\": \"為進階排程等後續課程的先修基礎，本學期務必修習以銜接專業軌道。\"\n        },\n        {\n          \"course_id\": \"11520IEEM230000\",\n          \"reason\": \"屬曾修未過科目，重修可補齊工業工程必備的統計分析能力。\"\n        },\n        {\n          \"course_id\": \"11520IEEM360000\",\n          \"reason\": \"已具備微積分先修條件，學習最佳化模型能直接應用於製程與資源分配。\"\n        },\n        {\n          \"course_id\": \"11520IEEM410000\",\n          \"reason\": \"無固定時間彈性高，可重複修習，適合作為學分補足與專題實作的緩衝。\"\n        }\n      ],\n      \"tradeoff\": \"優先修習專業核心與重修科目，穩固工業工程基礎軌道，但跨域技術課程較少。\"\n    },\n    {\n      \"plan_id\": \"B\",\n      \"course_ids\": [\n        \"11520IEEM350101\",\n        \"11520STAT310000\",\n        \"11520EECS100100\",\n        \"11520IEEM410000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520IEEM350101\",\n          \"reason\": \"選修此節次避開週五打工衝突，能掌握機器學習基礎以拓展智慧製造視野。\"\n        },\n        {\n          \"course_id\": \"11520STAT310000\",\n          \"reason\": \"每週一晚上授課不影響平日打工，可強化數據挖掘與商業分析技能。\"\n        },\n        {\n          \"course_id\": \"11520EECS100100\",\n          \"reason\": \"程式設計為現代工業工程核心工具，此時段安排能與機器學習課程形成技術互補。\"\n        },\n        {\n          \"course_id\": \"11520IEEM410000\",\n          \"reason\": \"時間彈性可配合打工與專案進度，確保總學分落在安全範圍內。\"\n        }\n      ],\n      \"tradeoff\": \"捨棄傳統IE核心改選程式與資料科學課程，強化數位轉型與科技產業就業競爭力。\"\n    },\n    {\n      \"plan_id\": \"C\",\n      \"course_ids\": [\n        \"11520IEEM230000\",\n        \"11520IEEM360000\",\n        \"11520STAT310000\",\n        \"11520IEEM410000\"\n      ],\n      \"reasons\": [\n        {\n          \"course_id\": \"11520IEEM230000\",\n          \"reason\": \"重修工程統計可鞏固數據推論基礎，為後續資料探勘與最佳化課程鋪路。\"\n        },\n        {\n          \"course_id\": \"11520IEEM360000\",\n          \"reason\": \"週三下午時段集中授課，便於學生完整投入最佳化理論的學習與演練。\"\n        },\n        {\n          \"course_id\": \"11520STAT310000\",\n          \"reason\": \"結合統計與最佳化基礎，資料探勘課程能進一步提升處理大數據的實務能力。\"\n        },\n        {\n          \"course_id\": \"11520IEEM410000\",\n          \"reason\": \"彈性時間方便安排打工或自主學習，維持學分總量適中且符合硬性限制。\"\n        }\n      ],\n      \"tradeoff\": \"著重統計與最佳化領域的深化，搭配資料探勘強化數據分析能力，適合未來從事供應鏈分析或營運研究。\"\n    }\n  ]\n}",
+      "ok": true,
+      "detail": "兩段共 192 秒（154 + 37）；程式檢查：沒有違規"
+    },
+    "tool_call": {
+      "ok": true,
+      "seconds": 2.7090426000067964,
+      "arguments": {
+        "kind": "avoid_slots",
+        "hard": true,
+        "params": {
+          "slots": "F5F6F7F8"
+        },
+        "source_text": "我週五下午要打工，那段時間一定不能排課。"
+      },
+      "semantic_match": true,
+      "detail": "update_constraints：avoid_slots {'slots': ['F5', 'F6', 'F7', 'F8']} hard=True"
+    }
+  }
+}

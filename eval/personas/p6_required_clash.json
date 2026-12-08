@@ -1,0 +1,23 @@
+{
+  "id": "P6",
+  "name": "兩門必修衝堂",
+  "description": "113 學年度入學，大三下。作業研究（T3T4R4）和品質管理（T3T4R3）都是必修、時間衝突，學生卻兩門都指定要修。不可能完全滿足：系統應該在確認步驟提醒，或修正 3 輪後清楚說明做不到。",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "entry_year": 113,
+    "target_semester": "11520",
+    "taken": [
+      {"subject_code": "IEEM1010", "title": "工業工程導論", "credits": 3, "grade": "B+", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1010", "title": "微積分一", "credits": 4, "grade": "B", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1020", "title": "微積分二", "credits": 4, "grade": "B", "passed": true, "semester": "11320"},
+      {"subject_code": "EECS1001", "title": "計算機程式設計", "credits": 3, "grade": "B+", "passed": true, "semester": "11320"},
+      {"subject_code": "IEEM2010", "title": "工程經濟", "credits": 3, "grade": "B", "passed": true, "semester": "11410"},
+      {"subject_code": "IEEM2300", "title": "工程統計", "credits": 3, "grade": "B-", "passed": true, "semester": "11410"},
+      {"subject_code": "GENE1100", "title": "科技與社會", "credits": 2, "grade": "A", "passed": true, "semester": "11420"}
+    ]
+  },
+  "constraints": [
+    {"kind": "must_include", "hard": true, "params": {"subject_codes": ["IEEM2201", "IEEM3200"]}, "source_text": "作業研究和品質管理這學期都要修"}
+  ]
+}

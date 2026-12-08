@@ -1,0 +1,665 @@
+{
+  "persona": "R1",
+  "persona_name": "工工系大四（真實課號）",
+  "time": "2026-11-30T21:43:02",
+  "variant": "V2",
+  "ok": true,
+  "error": null,
+  "calls": 1,
+  "seconds": 155.3,
+  "credit_limits": [
+    12.0,
+    18.0
+  ],
+  "final_violations": {},
+  "final_violation_messages": [],
+  "plans": {
+    "plans": [
+      {
+        "plan_id": "A",
+        "course_ids": [
+          "11520IEEM302000",
+          "11520IEEM306000",
+          "11520IEEM420000",
+          "11520IEEM513600"
+        ],
+        "reasons": [
+          {
+            "course_id": "11520IEEM302000",
+            "reason": "補足系定必修缺口，為畢業門檻唯一未修科目。"
+          },
+          {
+            "course_id": "11520IEEM306000",
+            "reason": "選修人因工程二，累積專業選修學分，時間安排在週四上午。"
+          },
+          {
+            "course_id": "11520IEEM420000",
+            "reason": "選修機率與統計應用，強化數據分析基礎，時間在週四下午。"
+          },
+          {
+            "course_id": "11520IEEM513600",
+            "reason": "選修深度學習及產業應用，提前接觸AI核心技術，時間在週四晚上。"
+          }
+        ],
+        "tradeoff": "本方案以「畢業進度優先」為核心，集中補齊必修與專業選修缺口，暫時擱置興趣課程，確保下學期不影響畢業門檻。"
+      },
+      {
+        "plan_id": "B",
+        "course_ids": [
+          "11520IEEM302000",
+          "11520IEEM511000",
+          "11520EE655000",
+          "11520ECON303800"
+        ],
+        "reasons": [
+          {
+            "course_id": "11520IEEM302000",
+            "reason": "必修缺口唯一科目，優先列入以符合畢業條件。"
+          },
+          {
+            "course_id": "11520IEEM511000",
+            "reason": "選修演算法特論，補足專業選修學分，時間安排在週二。"
+          },
+          {
+            "course_id": "11520EE655000",
+            "reason": "選修機器學習，回應學生對AI的興趣，時間在週一晚上。"
+          },
+          {
+            "course_id": "11520ECON303800",
+            "reason": "選修數據分析與機器學習，進一步深化興趣領域，時間在週四。"
+          }
+        ],
+        "tradeoff": "本方案以「興趣導向」為主軸，在滿足必修前提下，搭配兩門機器學習相關課程，專業選修僅補1門，適合想深耕AI領域的學生。"
+      },
+      {
+        "plan_id": "C",
+        "course_ids": [
+          "11520IEEM302000",
+          "11520IEEM309000",
+          "11520IEEM536000",
+          "11520STAT500900"
+        ],
+        "reasons": [
+          {
+            "course_id": "11520IEEM302000",
+            "reason": "必修缺口科目，確保畢業資格。"
+          },
+          {
+            "course_id": "11520IEEM309000",
+            "reason": "選修製造工程，填補專業選修學分，時間集中在週一。"
+          },
+          {
+            "course_id": "11520IEEM536000",
+            "reason": "選修半導體智慧製造，累積專業選修，時間安排在週二。"
+          },
+          {
+            "course_id": "11520STAT500900",
+            "reason": "選修機器學習理論，滿足興趣偏好，時間在週二、五。"
+          }
+        ],
+        "tradeoff": "本方案以「時間集中」為策略，將選課盡量安排在週一至週二，保留週三至週五完整空檔，適合希望減少跨日奔波或偏好固定時段學習的學生。"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "group_id": "IEEM-BS-112-REQ",
+      "name": "系定必修",
+      "required": 66.0,
+      "earned": 63.0,
+      "missing_subjects": [
+        "IEEM3020"
+      ],
+      "source_ref": "科目表「系定必修（69 學分）」，扣掉經濟學原理 3 學分（另列擇一）"
+    },
+    {
+      "group_id": "IEEM-BS-112-PRO",
+      "name": "專業選修",
+      "required": 21.0,
+      "earned": 12.0,
+      "missing_subjects": [
+        "IEEM2070",
+        "IEEM2140",
+        "IEEM3054",
+        "IEEM3057",
+        "IEEM3060",
+        "IEEM3090",
+        "IEEM3100",
+        "IEEM3101",
+        "IEEM3181",
+        "IEEM3200",
+        "IEEM4120",
+        "IEEM4121",
+        "IEEM4171",
+        "IEEM4200",
+        "IEEM4360",
+        "IEEM4433",
+        "IEEM4911",
+        "IEEM4921",
+        "IEEM5103",
+        "IEEM5104",
+        "IEEM5105",
+        "IEEM5108",
+        "IEEM5109",
+        "IEEM5110",
+        "IEEM5111",
+        "IEEM5127",
+        "IEEM5132",
+        "IEEM5134",
+        "IEEM5135",
+        "IEEM5136",
+        "IEEM5142",
+        "IEEM5160",
+        "IEEM5170",
+        "IEEM5191",
+        "IEEM5235",
+        "IEEM5237",
+        "IEEM5239",
+        "IEEM5240",
+        "IEEM5246",
+        "IEEM5249",
+        "IEEM5250",
+        "IEEM5311",
+        "IEEM5353",
+        "IEEM5360",
+        "IEEM5363",
+        "IEEM5367",
+        "IEEM5368",
+        "IEEM5369",
+        "IEEM5371",
+        "IEEM5380",
+        "IEEM5381",
+        "IEEM5401",
+        "IEEM5430",
+        "IEEM5451",
+        "IEEM5522",
+        "IEEM5523",
+        "IEEM5545",
+        "IEEM5546",
+        "IEEM5606",
+        "IEEM5800",
+        "IEEM6308"
+      ],
+      "source_ref": "科目表「專業選修（21 學分）」：IEEM 科號至少 12 學分，另 9 學分可修工工專業相關課程並由導師認證（系統只列 IEEM 科號）"
+    },
+    {
+      "group_id": "TOTAL",
+      "name": "畢業總學分",
+      "required": 129.0,
+      "earned": 105.0,
+      "missing_subjects": [],
+      "source_ref": "學則：畢業總學分"
+    }
+  ],
+  "candidates": [
+    {
+      "course_id": "11520IEEM302000",
+      "title": "作業研究二",
+      "credits": 3.0,
+      "slots": [
+        "W3",
+        "W4",
+        "F3"
+      ],
+      "category": "required",
+      "fills_group": "系定必修",
+      "relevance": 1.0
+    },
+    {
+      "course_id": "11520IEEM214000",
+      "title": "程式設計與應用",
+      "credits": 3.0,
+      "slots": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM306000",
+      "title": "人因工程二",
+      "credits": 3.0,
+      "slots": [
+        "Ra",
+        "Rb",
+        "Rc"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM309000",
+      "title": "製造工程",
+      "credits": 3.0,
+      "slots": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM310100",
+      "title": "生成式人工智慧辨識與倫理導論",
+      "credits": 2.0,
+      "slots": [
+        "W6",
+        "W7"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM420000",
+      "title": "機率與統計應用--模擬學",
+      "credits": 3.0,
+      "slots": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM436000",
+      "title": "電子商務",
+      "credits": 3.0,
+      "slots": [
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.6
+    },
+    {
+      "course_id": "11520IEEM510500",
+      "title": "統計方法",
+      "credits": 3.0,
+      "slots": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM511000",
+      "title": "演算法特論",
+      "credits": 3.0,
+      "slots": [
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM513200",
+      "title": "整數規劃與網路分析",
+      "credits": 3.0,
+      "slots": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM513400",
+      "title": "物聯網技術與應用",
+      "credits": 3.0,
+      "slots": [
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM513600",
+      "title": "深度學習及產業應用",
+      "credits": 3.0,
+      "slots": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM517000",
+      "title": "作業研究應用",
+      "credits": 3.0,
+      "slots": [
+        "W8",
+        "W9",
+        "F6"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM519100",
+      "title": "非線性規劃",
+      "credits": 3.0,
+      "slots": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM524900",
+      "title": "安全衛生管理",
+      "credits": 3.0,
+      "slots": [
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM535300",
+      "title": "智慧化企業整合",
+      "credits": 3.0,
+      "slots": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM536000",
+      "title": "半導體智慧製造",
+      "credits": 3.0,
+      "slots": [
+        "Ta",
+        "Tb",
+        "Tc"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM536300",
+      "title": "供應鏈管理",
+      "credits": 3.0,
+      "slots": [
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM536800",
+      "title": "半導體生產管理",
+      "credits": 3.0,
+      "slots": [
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM537100",
+      "title": "協同產品開發",
+      "credits": 3.0,
+      "slots": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM538000",
+      "title": "生產與營運管理",
+      "credits": 3.0,
+      "slots": [
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM540100",
+      "title": "創新研發管理",
+      "credits": 3.0,
+      "slots": [
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM552200",
+      "title": "系統工程與管理",
+      "credits": 3.0,
+      "slots": [
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520IEEM554500",
+      "title": "資料科學與知識庫技術應用",
+      "credits": 3.0,
+      "slots": [
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "category": "dept_elective",
+      "fills_group": "專業選修",
+      "relevance": 0.5
+    },
+    {
+      "course_id": "11520ECON303800",
+      "title": "數據分析與機器學習",
+      "credits": 3.0,
+      "slots": [
+        "Rn",
+        "R5",
+        "R6"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.8
+    },
+    {
+      "course_id": "11520EE370000",
+      "title": "機器學習導論",
+      "credits": 3.0,
+      "slots": [
+        "W3",
+        "W4",
+        "F4"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.8
+    },
+    {
+      "course_id": "11520ESS427000",
+      "title": "機器學習導論",
+      "credits": 3.0,
+      "slots": [
+        "T5",
+        "T6",
+        "R5",
+        "R6"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.8
+    },
+    {
+      "course_id": "11520BAI500200",
+      "title": "統計與機器學習概論二",
+      "credits": 3.0,
+      "slots": [
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.7
+    },
+    {
+      "course_id": "11520EE655000",
+      "title": "機器學習",
+      "credits": 3.0,
+      "slots": [
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.7
+    },
+    {
+      "course_id": "11520ICMS520100",
+      "title": "機器學習",
+      "credits": 3.0,
+      "slots": [
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.7
+    },
+    {
+      "course_id": "11520PME570200",
+      "title": "機器學習及應用",
+      "credits": 3.0,
+      "slots": [
+        "W3",
+        "W4",
+        "Wn"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.7
+    },
+    {
+      "course_id": "11520STAT500900",
+      "title": "機器學習理論",
+      "credits": 3.0,
+      "slots": [
+        "T7",
+        "T8",
+        "F8"
+      ],
+      "category": "interest",
+      "fills_group": "興趣",
+      "relevance": 0.7
+    }
+  ],
+  "candidate_summary": "32 門候選課（required 1、dept_elective 23、interest 8）；排除：和缺口、興趣無關 2714、已修過 124、先修未過 23",
+  "notes": [],
+  "trace": [
+    {
+      "round": 1,
+      "agent": "scheduler",
+      "seconds": 155.27,
+      "attempts": 1,
+      "prompt_tokens": 2043,
+      "cached_tokens": 0,
+      "gen_tokens": 4879,
+      "prompt_tps": 233.29752983250765,
+      "gen_tps": 33.61424982886398,
+      "reasoning_chars": 8195,
+      "finish_reason": "stop",
+      "errors": [],
+      "violations": {},
+      "plans": {
+        "A": [
+          "11520IEEM302000",
+          "11520IEEM306000",
+          "11520IEEM420000",
+          "11520IEEM513600"
+        ],
+        "B": [
+          "11520IEEM302000",
+          "11520IEEM511000",
+          "11520EE655000",
+          "11520ECON303800"
+        ],
+        "C": [
+          "11520IEEM302000",
+          "11520IEEM309000",
+          "11520IEEM536000",
+          "11520STAT500900"
+        ]
+      }
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是大學排課助理。根據學生資料，從「候選課程」中排出下學期的三個課表方案 A、B、C。\n\n必須遵守（程式會逐條檢查，違反會退回給你修正）：\n1. 只能使用候選清單裡的科號，完整照抄，不要自己編。\n2. 同一個方案裡，任兩門課的上課時段不能重疊。看「時間」欄：同一天的同一節出現在兩門課，就是衝堂。\n3. 同一門科目（課名相同、只是班別不同）在同一個方案只能選一個班。\n4. 每個方案的總學分要在 12–18 學分之間。\n5. 學生的硬性限制一定要遵守。\n6. 三個方案要有明顯不同的取捨，例如「必修優先」「興趣優先」「時間集中」，不要只差一門課。\n\n排課原則：\n- 優先補必修缺口，再補選修與通識缺口。\n- 學生的軟性偏好能做到就做到，做不到的要在取捨說明裡講清楚。\n- 每門課寫一句選課理由（為什麼選它、補哪個缺口）；每個方案寫一句取捨說明。\n\n依指定的 JSON 格式輸出三個方案，plan_id 依序為 A、B、C。\n"
+    },
+    {
+      "role": "user",
+      "content": "## 學生\nIEEM 學士班，112 學年度入學，要排 115 學年度第 2 學期的課。\n\n## 畢業缺口\n- 系定必修：已修 63 / 需要 66 學分（還差 3）；尚未修過：IEEM3020\n- 專業選修：已修 12 / 需要 21 學分（還差 9）；尚未修過：IEEM2070、IEEM2140、IEEM3054、IEEM3057、IEEM3060、IEEM3090、IEEM3100、IEEM3101、IEEM3181、IEEM3200、IEEM4120、IEEM4121、IEEM4171、IEEM4200、IEEM4360 等 61 門\n- 畢業總學分：已修 105 / 需要 129 學分（還差 24）\n\n## 限制條件\n硬性（一定要遵守）：\n- 無\n軟性（盡量做到）：\n- 偏好和「機器學習」相關的課（學生說：「對機器學習有興趣」）\n\n## 學分範圍\n每個方案 12–18 學分\n\n## 候選課程（共 32 門）\n科號｜課名｜學分｜時間｜類別｜可補的缺口\n11520IEEM302000｜作業研究二｜3｜W3W4F3（週三 3-4、週五 3）｜必修｜系定必修\n11520IEEM214000｜程式設計與應用｜3｜W7W8W9（週三 7-9）｜系選修｜專業選修\n11520IEEM306000｜人因工程二｜3｜RaRbRc（週四 a-c）｜系選修｜專業選修\n11520IEEM309000｜製造工程｜3｜M5M6M7（週一 5-7）｜系選修｜專業選修\n11520IEEM310100｜生成式人工智慧辨識與倫理導論｜2｜W6W7（週三 6-7）｜系選修｜專業選修\n11520IEEM420000｜機率與統計應用--模擬學｜3｜R2R3R4（週四 2-4）｜系選修｜專業選修\n11520IEEM436000｜電子商務｜3｜W6W7W8（週三 6-8）｜系選修｜專業選修\n11520IEEM510500｜統計方法｜3｜F2F3F4（週五 2-4）｜系選修｜專業選修\n11520IEEM511000｜演算法特論｜3｜T2T3T4（週二 2-4）｜系選修｜專業選修\n11520IEEM513200｜整數規劃與網路分析｜3｜R2R3R4（週四 2-4）｜系選修｜專業選修\n11520IEEM513400｜物聯網技術與應用｜3｜F6F7F8（週五 6-8）｜系選修｜專業選修\n11520IEEM513600｜深度學習及產業應用｜3｜R7R8R9（週四 7-9）｜系選修｜專業選修\n11520IEEM517000｜作業研究應用｜3｜W8W9F6（週三 8-9、週五 6）｜系選修｜專業選修\n11520IEEM519100｜非線性規劃｜3｜M5M6M7（週一 5-7）｜系選修｜專業選修\n11520IEEM524900｜安全衛生管理｜3｜W2W3W4（週三 2-4）｜系選修｜專業選修\n11520IEEM535300｜智慧化企業整合｜3｜F2F3F4（週五 2-4）｜系選修｜專業選修\n11520IEEM536000｜半導體智慧製造｜3｜TaTbTc（週二 a-c）｜系選修｜專業選修\n11520IEEM536300｜供應鏈管理｜3｜W2W3W4（週三 2-4）｜系選修｜專業選修\n11520IEEM536800｜半導體生產管理｜3｜M6M7M8（週一 6-8）｜系選修｜專業選修\n11520IEEM537100｜協同產品開發｜3｜R2R3R4（週四 2-4）｜系選修｜專業選修\n11520IEEM538000｜生產與營運管理｜3｜M6M7M8（週一 6-8）｜系選修｜專業選修\n11520IEEM540100｜創新研發管理｜3｜T6T7T8（週二 6-8）｜系選修｜專業選修\n11520IEEM552200｜系統工程與管理｜3｜F6F7F8（週五 6-8）｜系選修｜專業選修\n11520IEEM554500｜資料科學與知識庫技術應用｜3｜M6M7M8（週一 6-8）｜系選修｜專業選修\n11520ECON303800｜數據分析與機器學習｜3｜RnR5R6（週四 n-6）｜興趣｜興趣\n11520EE370000｜機器學習導論｜3｜W3W4F4（週三 3-4、週五 4）｜興趣｜興趣\n11520ESS427000｜機器學習導論｜3｜T5T6R5R6（週二 5-6、週四 5-6）｜興趣｜興趣\n11520BAI500200｜統計與機器學習概論二｜3｜T2T3T4（週二 2-4）｜興趣｜興趣\n11520EE655000｜機器學習｜3｜M7M8M9（週一 7-9）｜興趣｜興趣\n11520ICMS520100｜機器學習｜3｜T2T3T4（週二 2-4）｜興趣｜興趣\n11520PME570200｜機器學習及應用｜3｜W3W4Wn（週三 3-n）｜興趣｜興趣\n11520STAT500900｜機器學習理論｜3｜T7T8F8（週二 7-8、週五 8）｜興趣｜興趣"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"plans\":[{\"plan_id\":\"A\",\"course_ids\":[\"11520IEEM302000\",\"11520IEEM306000\",\"11520IEEM420000\",\"11520IEEM513600\"],\"reasons\":[{\"course_id\":\"11520IEEM302000\",\"reason\":\"補足系定必修缺口，為畢業門檻唯一未修科目。\"},{\"course_id\":\"11520IEEM306000\",\"reason\":\"選修人因工程二，累積專業選修學分，時間安排在週四上午。\"},{\"course_id\":\"11520IEEM420000\",\"reason\":\"選修機率與統計應用，強化數據分析基礎，時間在週四下午。\"},{\"course_id\":\"11520IEEM513600\",\"reason\":\"選修深度學習及產業應用，提前接觸AI核心技術，時間在週四晚上。\"}],\"tradeoff\":\"本方案以「畢業進度優先」為核心，集中補齊必修與專業選修缺口，暫時擱置興趣課程，確保下學期不影響畢業門檻。\"},{\"plan_id\":\"B\",\"course_ids\":[\"11520IEEM302000\",\"11520IEEM511000\",\"11520EE655000\",\"11520ECON303800\"],\"reasons\":[{\"course_id\":\"11520IEEM302000\",\"reason\":\"必修缺口唯一科目，優先列入以符合畢業條件。\"},{\"course_id\":\"11520IEEM511000\",\"reason\":\"選修演算法特論，補足專業選修學分，時間安排在週二。\"},{\"course_id\":\"11520EE655000\",\"reason\":\"選修機器學習，回應學生對AI的興趣，時間在週一晚上。\"},{\"course_id\":\"11520ECON303800\",\"reason\":\"選修數據分析與機器學習，進一步深化興趣領域，時間在週四。\"}],\"tradeoff\":\"本方案以「興趣導向」為主軸，在滿足必修前提下，搭配兩門機器學習相關課程，專業選修僅補1門，適合想深耕AI領域的學生。\"},{\"plan_id\":\"C\",\"course_ids\":[\"11520IEEM302000\",\"11520IEEM309000\",\"11520IEEM536000\",\"11520STAT500900\"],\"reasons\":[{\"course_id\":\"11520IEEM302000\",\"reason\":\"必修缺口科目，確保畢業資格。\"},{\"course_id\":\"11520IEEM309000\",\"reason\":\"選修製造工程，填補專業選修學分，時間集中在週一。\"},{\"course_id\":\"11520IEEM536000\",\"reason\":\"選修半導體智慧製造，累積專業選修，時間安排在週二。\"},{\"course_id\":\"11520STAT500900\",\"reason\":\"選修機器學習理論，滿足興趣偏好，時間在週二、五。\"}],\"tradeoff\":\"本方案以「時間集中」為策略，將選課盡量安排在週一至週二，保留週三至週五完整空檔，適合希望減少跨日奔波或偏好固定時段學習的學生。\"}]}"
+    }
+  ]
+}

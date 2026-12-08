@@ -1,0 +1,23 @@
+{
+  "id": "P1",
+  "name": "大二基本款",
+  "description": "114 學年度入學，大二下。沒有特別的限制，看系統能不能照必修進度排出合理的課表。",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "entry_year": 114,
+    "target_semester": "11520",
+    "taken": [
+      {"subject_code": "IEEM1010", "title": "工業工程導論", "credits": 3, "grade": "A", "passed": true, "semester": "11410"},
+      {"subject_code": "MATH1010", "title": "微積分一", "credits": 4, "grade": "B+", "passed": true, "semester": "11410"},
+      {"subject_code": "GENE1200", "title": "哲學與人生", "credits": 2, "grade": "A", "passed": true, "semester": "11410"},
+      {"subject_code": "MATH1020", "title": "微積分二", "credits": 4, "grade": "B", "passed": true, "semester": "11420"},
+      {"subject_code": "EECS1001", "title": "計算機程式設計", "credits": 3, "grade": "A-", "passed": true, "semester": "11420"},
+      {"subject_code": "LANG2000", "title": "英文寫作", "credits": 2, "grade": "B+", "passed": true, "semester": "11420"},
+      {"subject_code": "IEEM2010", "title": "工程經濟", "credits": 3, "grade": "B", "passed": true, "semester": "11510"},
+      {"subject_code": "IEEM2300", "title": "工程統計", "credits": 3, "grade": "B-", "passed": true, "semester": "11510"},
+      {"subject_code": "GENE2100", "title": "心理學導論", "credits": 2, "grade": "A", "passed": true, "semester": "11510"}
+    ]
+  },
+  "constraints": []
+}

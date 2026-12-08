@@ -1,0 +1,360 @@
+{
+  "id": "R1",
+  "name": "工工系大四（真實課號）",
+  "description": "學號 112999001（前三碼 112 → 適用 112 學年度科目表），大四下。用真實課號與科目表：必修只剩被當的作業研究二要重修，專業選修還差 9 學分，對機器學習有興趣，學分想控制在 12–18。（修課紀錄是虛構的）",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "student_id": "112999001",
+    "target_semester": "11520",
+    "taken": [
+      {
+        "subject_code": "E1001",
+        "title": "工程導論",
+        "credits": 2,
+        "grade": "A",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "MATH1030",
+        "title": "微積分Ｂ一",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "PHYS1133",
+        "title": "普通物理Ｂ一",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "PHYS1010",
+        "title": "普通物理實驗一",
+        "credits": 1,
+        "grade": "A",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "PME1013",
+        "title": "工程圖學",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "ECON1001",
+        "title": "經濟學原理一",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "IEEM1010",
+        "title": "計算機程式語言",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "CL1010",
+        "title": "大學中文",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "LANG1010",
+        "title": "中高級英文一",
+        "credits": 2,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "MATH1040",
+        "title": "微積分Ｂ二",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "PHYS1143",
+        "title": "普通物理Ｂ二",
+        "credits": 3,
+        "grade": "B-",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "PHYS1020",
+        "title": "普通物理實驗二",
+        "credits": 1,
+        "grade": "A",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "PME1015",
+        "title": "工場實習一",
+        "credits": 1,
+        "grade": "A",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "LANG1020",
+        "title": "中高級英文二",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "GEC1102",
+        "title": "批判思考（通識）",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "GEC1115",
+        "title": "統計思維與分析",
+        "credits": 3,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "IEEM2010",
+        "title": "線性代數",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM2021",
+        "title": "離散數學",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM2030",
+        "title": "機率論",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM2810",
+        "title": "工程經濟",
+        "credits": 3,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM2080",
+        "title": "製造程序",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "LANG2000",
+        "title": "中高級選讀英文-學術簡報與發表",
+        "credits": 2,
+        "grade": "A",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "FL3501",
+        "title": "魯濱遜漂流記：全球脈絡下的多重文本",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM2040",
+        "title": "工程統計",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "IEEM2050",
+        "title": "心理學",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "IEEM2110",
+        "title": "工作研究",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "IEEM3140",
+        "title": "資料結構",
+        "credits": 3,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "LANG2000",
+        "title": "中高級選讀英文-科技論文寫作",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "FL2158",
+        "title": "偵探、恐怖、愛倫坡",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "IEEM3010",
+        "title": "作業研究一",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "IEEM3030",
+        "title": "品質管制",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "IEEM3050",
+        "title": "人因工程一",
+        "credits": 3,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "IEEM3071",
+        "title": "會計學",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "CL2806",
+        "title": "古今詩詞吟唱",
+        "credits": 2,
+        "grade": "A",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "IEEM3020",
+        "title": "作業研究二",
+        "credits": 3,
+        "grade": "D",
+        "passed": false,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "IEEM3040",
+        "title": "生產計劃與管制",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "IEEM3160",
+        "title": "資料庫管理系統",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "AES4702",
+        "title": "永續環境治理的設計思考",
+        "credits": 3,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "IEEM4010",
+        "title": "工業工程專題",
+        "credits": 2,
+        "grade": "A",
+        "passed": true,
+        "semester": "11510"
+      },
+      {
+        "subject_code": "IEEM4391",
+        "title": "智慧製造專題",
+        "credits": 3,
+        "grade": "A",
+        "passed": true,
+        "semester": "11510"
+      },
+      {
+        "subject_code": "IEEM4800",
+        "title": "工業安全",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11510"
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "kind": "prefer_topic",
+      "hard": false,
+      "params": {
+        "topic": "機器學習"
+      },
+      "source_text": "對機器學習有興趣"
+    },
+    {
+      "kind": "credit_range",
+      "hard": true,
+      "params": {
+        "min": 12,
+        "max": 18
+      },
+      "source_text": "最後一學期想修 12 到 18 學分"
+    }
+  ]
+}

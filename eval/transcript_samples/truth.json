@@ -1,0 +1,172 @@
+{
+ "student_id": "113999123",
+ "entry": "113年9月",
+ "terms": [
+  {
+   "term": "113學年度第1學期",
+   "leave": false,
+   "earned": 14,
+   "courses": [
+    {
+     "code": "IEEM101000",
+     "title": "工業工程導論",
+     "credits": 2,
+     "grade": "A"
+    },
+    {
+     "code": "MATH103001",
+     "title": "微積分Ｂ一",
+     "credits": 3,
+     "grade": "B+"
+    },
+    {
+     "code": "PHYS113302",
+     "title": "普通物理Ｂ一",
+     "credits": 3,
+     "grade": "B"
+    },
+    {
+     "code": "CL 101003",
+     "title": "大學中文",
+     "credits": 2,
+     "grade": "A-"
+    },
+    {
+     "code": "LANG101005",
+     "title": "大一英文一",
+     "credits": 2,
+     "grade": "#A"
+    },
+    {
+     "code": "PE 111021",
+     "title": "大一體育",
+     "credits": 0,
+     "grade": "A"
+    },
+    {
+     "code": "GE 168200",
+     "title": "鑑識科學的奧妙",
+     "credits": 2,
+     "grade": "A+"
+    }
+   ]
+  },
+  {
+   "term": "113學年度第2學期",
+   "leave": false,
+   "earned": 14,
+   "courses": [
+    {
+     "code": "MATH104002",
+     "title": "微積分Ｂ二",
+     "credits": 3,
+     "grade": "@D"
+    },
+    {
+     "code": "PHYS114301",
+     "title": "普通物理Ｂ二",
+     "credits": 3,
+     "grade": "C+"
+    },
+    {
+     "code": "ECON100104",
+     "title": "經濟學原理一",
+     "credits": 3,
+     "grade": "A"
+    },
+    {
+     "code": "IEEM201000",
+     "title": "線性代數",
+     "credits": 3,
+     "grade": "#A-"
+    },
+    {
+     "code": "LANG102003",
+     "title": "大一英文二",
+     "credits": 2,
+     "grade": "B+"
+    },
+    {
+     "code": "PE 112033",
+     "title": "大一體育",
+     "credits": 0,
+     "grade": "A-"
+    },
+    {
+     "code": "CS 135500",
+     "title": "計算機程式設計一",
+     "credits": 3,
+     "grade": "$A+"
+    },
+    {
+     "code": "GEC 112300",
+     "title": "漢代歷史與思想",
+     "credits": 2,
+     "grade": "W"
+    }
+   ]
+  },
+  {
+   "term": "113學年度暑期課程",
+   "leave": false,
+   "earned": 3,
+   "courses": [
+    {
+     "code": "MATH104090",
+     "title": "微積分Ｂ二",
+     "credits": 3,
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "term": "114學年度第1學期",
+   "leave": true,
+   "earned": null,
+   "courses": []
+  },
+  {
+   "term": "114學年度第2學期",
+   "leave": false,
+   "earned": 14,
+   "courses": [
+    {
+     "code": "IEEM203000",
+     "title": "機率論",
+     "credits": 3,
+     "grade": "B+"
+    },
+    {
+     "code": "IEEM204000",
+     "title": "工程統計",
+     "credits": 3,
+     "grade": "A"
+    },
+    {
+     "code": "IEEM208000",
+     "title": "製造程序",
+     "credits": 3,
+     "grade": "A-"
+    },
+    {
+     "code": "IEEM281000",
+     "title": "工程經濟",
+     "credits": 3,
+     "grade": "#B+"
+    },
+    {
+     "code": "QF 322600",
+     "title": "操盤人講堂",
+     "credits": 2,
+     "grade": "A+"
+    },
+    {
+     "code": "PE 206087",
+     "title": "重量訓練",
+     "credits": 0,
+     "grade": "B+"
+    }
+   ]
+  }
+ ]
+}

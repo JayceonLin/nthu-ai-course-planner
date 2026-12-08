@@ -1,0 +1,13 @@
+連線到 http://127.0.0.1:8080 …
+模型：Qwen3.6-35B-A3B-Q4_K_M.gguf
+
+[1/2] 速度：短回答（thinking 關） …
+      [通過] 生成 171 tokens，13.1 tok/s
+[2/2] 速度：讀入 60 門候選課 …
+      [通過] 讀入 4811 tokens，155 tok/s，總共 31.2 秒
+
+===== 結論 =====
+模型：Qwen3.6-35B-A3B-Q4_K_M.gguf（b12859-aa631e031）
+生成速度：13.1 tok/s；讀入速度：155 tok/s
+排課 Agent 呼叫方式：這次沒有測
+完整結果：E:\生成式AI期末\course-planner\eval\results\bench_warmup_20261201-224005.json

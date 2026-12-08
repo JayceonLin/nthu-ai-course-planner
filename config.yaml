@@ -1,0 +1,46 @@
+# AI 排課助理設定檔
+# 用 planner.config.load_config() 讀取（一律以 UTF-8 開啟）
+
+target_semester: "11520"          # 115 學年度第 2 學期
+
+# 匯出行事曆用：開學那週的星期一與上課週數（暫定，請依清大 115 學年度行事曆確認；介面上也可以改）
+calendar:
+  first_monday: "2027-02-22"
+  weeks: 16
+
+paths:
+  db: data/courses.db
+  rules_index: data/rules_index   # scripts/build_rule_index.py 建的修課規定索引
+  raw: data/raw
+  results: eval/results
+
+llm:
+  base_url: http://127.0.0.1:8080/v1
+  model: local
+  timeout: 600                    # 秒；11/30 實測 35B 開 thinking 排一次課約 160 秒，長 prompt 讀入另需約 70 秒
+
+# 各 Agent 的推理模式與溫度（見架構規格「各 Agent 規格」）
+agents:
+  coordinator:   {thinking: false, temperature: 0.3}
+  rules_analyst: {thinking: false, temperature: 0.2, max_tokens: 3000}    # 從檢索到的條文挑重點，不需要推理
+  scheduler:     {thinking: true,  temperature: 0.4, max_tokens: 10000,   # 推理約 4k + JSON 約 2k
+                  repair_thinking: true}  # 修正輪是否推理：true／false／"after_first"（第一次修正不推理，之後推理）
+  reviewer:      {thinking: true,  temperature: 0.1, max_tokens: 8000}
+
+graph:
+  max_rounds: 3                   # 修正輪數上限（第一次排課之後最多再修正幾輪；檢查與審查共用）
+  enable_check: true              # 消融實驗用：關掉 = V1 純 LLM
+  enable_review: true             # 消融實驗用：關掉 = V2
+  enable_rules: true              # 規定分析 Agent（需要先建 data/rules_index）
+
+checker:
+  similarity_threshold: 0.8       # 兩方案科目 Jaccard 超過就算太像
+  suggest_replacements: true      # 退回時附上程式算好的換課建議（同缺口、不衝堂）；消融實驗可關掉
+  # 每學期修課學分上下限：學則第十二條（114 學年度教務章則彙輯）
+  # 學士班一到三年級 16–25；第四學年（含延長修業）9–25。from_year = 從第幾學年起適用
+  credit_limits:
+    學士班:
+      - {from_year: 1, min: 16, max: 25}
+      - {from_year: 4, min: 9, max: 25}
+  # 可以重複修、不算「已修過」的科目代碼（例如專題、體育），匯入資料時再補
+  repeatable_subjects: []

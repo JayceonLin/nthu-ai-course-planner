@@ -1,0 +1,63 @@
+{
+  "label": "tune-default",
+  "time": "2026-12-01T10:39:16",
+  "base_url": "http://127.0.0.1:8080",
+  "server": {
+    "model_path": "E:\\生成式AI期末\\models\\models--ggml-org--Qwen3.6-35B-A3B-GGUF\\snapshots\\52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a\\Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "build_info": "b12859-aa631e031",
+    "modalities": {
+      "vision": true,
+      "video": true,
+      "audio": false
+    },
+    "chat_template_caps": {
+      "supports_object_arguments": true,
+      "supports_parallel_tool_calls": true,
+      "supports_preserve_reasoning": true,
+      "supports_reasoning_effort": false,
+      "supports_string_content": true,
+      "supports_system_role": true,
+      "supports_tool_calls": true,
+      "supports_tools": true,
+      "supports_typed_content": true,
+      "reasoning_effort_levels": [],
+      "reasoning_effort_rejected": []
+    }
+  },
+  "n_ctx": 32768,
+  "verdict": {
+    "thinking_tested": false,
+    "gen_tps": 30.83004056594179,
+    "prompt_tps": 269.5988440928545,
+    "thinking_off_method": null,
+    "scheduler_call_mode": "unknown",
+    "scheduler_seconds": null,
+    "first_try_violations": null
+  },
+  "results": {
+    "speed_short": {
+      "ok": true,
+      "seconds": 6.8362841999623924,
+      "metrics": {
+        "prompt_tokens": 50,
+        "gen_tokens": 165,
+        "prompt_tps": 33.38842423331831,
+        "gen_tps": 30.83004056594179
+      },
+      "detail": "生成 165 tokens，30.8 tok/s",
+      "content": "大四下學期選課關鍵在於「畢業門檻確認」與「職涯銜接」。首先，務必仔細核對系所規定的必修與選修學分需求，確保修滿畢業所需學分，並確認是否需通過口試或專題報告，這些通常有嚴格的時間節點。其次，若計畫求學或就業，此階段應減少負擔，避免選修過重課程影響申請或面試準備；若決定就業，可考慮選修與職場技能相關的實用課程。此外，注意選課系統開放時間，熱門課程往往秒殺，建議預備備案。最後，諮詢導師或學長姐，確認是否有未修習的必修科目或補學分機會，確保順利畢業，無縫接軌下一階段人生。"
+    },
+    "speed_long": {
+      "ok": true,
+      "seconds": 17.904234799963888,
+      "metrics": {
+        "prompt_tokens": 4811,
+        "gen_tokens": 2,
+        "prompt_tps": 269.5988440928545,
+        "gen_tps": 27.341827527751956
+      },
+      "detail": "讀入 4811 tokens，270 tok/s，總共 17.9 秒",
+      "content": "6"
+    }
+  }
+}

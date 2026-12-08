@@ -1,0 +1,188 @@
+{
+  "dept": "IEEM",
+  "degree": "學士班",
+  "entry_years": [
+    111,
+    112,
+    113,
+    114
+  ],
+  "total_credits": 129,
+  "source": "工業工程與工程管理學系 111–114 學年度入學學生必修科目、學分數暨畢業總學分表（四屆內容相同；114 學年度明列微積分 B、普通物理 B）",
+  "source_files": [
+    "data/raw/requirements/IEEM111.pdf",
+    "data/raw/requirements/IEEM112.pdf",
+    "data/raw/rules/教務章則彙輯_113.pdf（附錄，第 166 頁）",
+    "data/raw/rules/教務章則彙輯_114.pdf（附錄，第 177 頁）"
+  ],
+  "groups": [
+    {
+      "key": "REQ",
+      "name": "系定必修",
+      "kind": "required",
+      "min_credits": 66,
+      "subjects": [
+        "E1001",
+        "MATH1030",
+        "MATH1040",
+        "PME1013",
+        "PME1015",
+        "PHYS1133",
+        "PHYS1143",
+        "PHYS1010",
+        "PHYS1020",
+        "IEEM2050",
+        "IEEM1010",
+        "IEEM2110",
+        "IEEM2030",
+        "IEEM2810",
+        "IEEM2040",
+        "IEEM2010",
+        "IEEM2021",
+        "IEEM2080",
+        "IEEM3050",
+        "IEEM3030",
+        "IEEM3040",
+        "IEEM3071",
+        "IEEM3010",
+        "IEEM3020",
+        "IEEM4010"
+      ],
+      "source_ref": "科目表「系定必修（69 學分）」，扣掉經濟學原理 3 學分（另列擇一）",
+      "subject_names": {
+        "E1001": "工程導論",
+        "MATH1030": "微積分一（Ｂ一）",
+        "MATH1040": "微積分二（Ｂ二）",
+        "PME1013": "工程圖學",
+        "PME1015": "工場實習",
+        "PHYS1133": "普通物理一（Ｂ一）",
+        "PHYS1143": "普通物理二（Ｂ二）",
+        "PHYS1010": "普通物理實驗一",
+        "PHYS1020": "普通物理實驗二",
+        "IEEM2050": "心理學",
+        "IEEM1010": "計算機程式語言",
+        "IEEM2110": "工作研究",
+        "IEEM2030": "機率論",
+        "IEEM2810": "工程經濟",
+        "IEEM2040": "工程統計",
+        "IEEM2010": "線性代數",
+        "IEEM2021": "離散數學",
+        "IEEM2080": "製造程序",
+        "IEEM3050": "人因工程一",
+        "IEEM3030": "品質管制",
+        "IEEM3040": "生產計劃與管制",
+        "IEEM3071": "會計學",
+        "IEEM3010": "作業研究一",
+        "IEEM3020": "作業研究二",
+        "IEEM4010": "工業工程專題"
+      }
+    },
+    {
+      "key": "ECON",
+      "name": "系定必修：經濟學原理（一、二擇一）",
+      "kind": "elective_pool",
+      "min_credits": 3,
+      "min_courses": 1,
+      "subjects": [
+        "ECON1001",
+        "ECON1002"
+      ],
+      "source_ref": "科目表：經濟學原理一及經濟學原理二（擇 1 修之）"
+    },
+    {
+      "key": "CHN",
+      "name": "校定必修：大學中文",
+      "kind": "required",
+      "min_credits": 2,
+      "subjects": [
+        "CL1010"
+      ],
+      "source_ref": "科目表「校定必修」"
+    },
+    {
+      "key": "ENG",
+      "name": "校定必修：英文領域",
+      "kind": "elective_pool",
+      "min_credits": 8,
+      "subjects": [
+        "LANG1010",
+        "LANG1011",
+        "LANG1012",
+        "LANG1020",
+        "LANG1021",
+        "LANG1022",
+        "LANG1030",
+        "LANG2000"
+      ],
+      "source_ref": "科目表「校定必修」：英文領域 8 學分；通過本校英語能力檢定者得免修選讀英文 2 學分"
+    },
+    {
+      "key": "GEC",
+      "name": "核心通識",
+      "kind": "ge",
+      "ge_category": "核心通識",
+      "min_credits": 8,
+      "min_courses": 4,
+      "source_ref": "科目表：核心必修 8–12 學分，須於四個不同核心向度各選一門，至少四門"
+    },
+    {
+      "key": "GEALL",
+      "name": "通識合計",
+      "kind": "ge",
+      "ge_category": "核心通識,選修通識",
+      "min_credits": 20,
+      "source_ref": "科目表：通識課程合計 20 學分（核心 8–12、選修 8–12）"
+    },
+    {
+      "key": "PRO",
+      "name": "專業選修",
+      "kind": "elective_pool",
+      "min_credits": 21,
+      "dept_pool": "IEEM",
+      "subjects": [],
+      "source_ref": "科目表「專業選修（21 學分）」：IEEM 科號至少 12 學分，另 9 學分可修工工專業相關課程並由導師認證（系統只列 IEEM 科號）"
+    }
+  ],
+  "dept_pool_exclude_titles": [
+    "書報討論",
+    "論文",
+    "專題演講",
+    "博士班",
+    "碩士班",
+    "研究生"
+  ],
+  "equivalences": [
+    [
+      "CL1010",
+      "CL1020",
+      "大學中文上、下學期課號"
+    ],
+    [
+      "PME1015",
+      "PME1016",
+      "工場實習（下學期課號，推測為同一門課，待確認）"
+    ]
+  ],
+  "substitutions": [
+    [
+      "MATH1030",
+      "MATH1010",
+      "科目表要求微積分Ｂ一，修Ａ一可以代替（反過來不行）"
+    ],
+    [
+      "MATH1040",
+      "MATH1020",
+      "科目表要求微積分Ｂ二，修Ａ二可以代替（反過來不行）"
+    ],
+    [
+      "PHYS1133",
+      "PHYS1134",
+      "科目表要求普通物理Ｂ一，修Ａ一可以代替（反過來不行）"
+    ],
+    [
+      "PHYS1143",
+      "PHYS1144",
+      "科目表要求普通物理Ｂ二，修Ａ二可以代替（反過來不行）"
+    ]
+  ]
+}

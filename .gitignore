@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 模型檔體積大，放在專案外的 ..\models\
+models/
+*.gguf
+data/chroma/
+
+# 成績單等個人資料（成績單只在記憶體處理，這裡是保險）
+data/private/
+*.transcript.*
+*成績單*.pdf
+
+# llama-server 的執行紀錄（只有時間統計，量大）
+eval/results/server_logs/
+
+# 第一次 agent 測試的紀錄被 PowerShell 轉成 UTF-16 亂碼，內容與 agent_tests_20261201-0946.md 相同
+eval/results/agent_tests.log

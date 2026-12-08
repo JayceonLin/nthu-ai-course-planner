@@ -1,0 +1,24 @@
+{
+  "id": "P4",
+  "name": "重修與舊課名",
+  "description": "113 學年度入學，大三下。修過舊課名的作業研究（一）（可抵免作業研究），舊課名的機率與統計和微積分二被當，這學期一定要把統計重修過。",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "entry_year": 113,
+    "target_semester": "11520",
+    "taken": [
+      {"subject_code": "IEEM1010", "title": "工業工程導論", "credits": 3, "grade": "B", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1010", "title": "微積分一", "credits": 4, "grade": "C", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1020", "title": "微積分二", "credits": 4, "grade": "E", "passed": false, "semester": "11320"},
+      {"subject_code": "EECS1001", "title": "計算機程式設計", "credits": 3, "grade": "B-", "passed": true, "semester": "11320"},
+      {"subject_code": "IEEM2350", "title": "機率與統計", "credits": 3, "grade": "D", "passed": false, "semester": "11410"},
+      {"subject_code": "IEEM2010", "title": "工程經濟", "credits": 3, "grade": "C+", "passed": true, "semester": "11410"},
+      {"subject_code": "IEEM2100", "title": "作業研究（一）", "credits": 3, "grade": "B", "passed": true, "semester": "11420"},
+      {"subject_code": "GENE1100", "title": "科技與社會", "credits": 2, "grade": "A-", "passed": true, "semester": "11420"}
+    ]
+  },
+  "constraints": [
+    {"kind": "must_include", "hard": true, "params": {"subject_codes": ["IEEM2300"]}, "source_text": "這學期一定要把統計重修過"}
+  ]
+}

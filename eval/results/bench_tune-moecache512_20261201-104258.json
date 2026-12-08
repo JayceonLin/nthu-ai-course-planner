@@ -1,0 +1,63 @@
+{
+  "label": "tune-moecache512",
+  "time": "2026-12-01T10:42:58",
+  "base_url": "http://127.0.0.1:8080",
+  "server": {
+    "model_path": "E:\\生成式AI期末\\models\\models--ggml-org--Qwen3.6-35B-A3B-GGUF\\snapshots\\52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a\\Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "build_info": "b12859-aa631e031",
+    "modalities": {
+      "vision": true,
+      "video": true,
+      "audio": false
+    },
+    "chat_template_caps": {
+      "supports_object_arguments": true,
+      "supports_parallel_tool_calls": true,
+      "supports_preserve_reasoning": true,
+      "supports_reasoning_effort": false,
+      "supports_string_content": true,
+      "supports_system_role": true,
+      "supports_tool_calls": true,
+      "supports_tools": true,
+      "supports_typed_content": true,
+      "reasoning_effort_levels": [],
+      "reasoning_effort_rejected": []
+    }
+  },
+  "n_ctx": 32768,
+  "verdict": {
+    "thinking_tested": false,
+    "gen_tps": 20.209098371076177,
+    "prompt_tps": 275.46482183678523,
+    "thinking_off_method": null,
+    "scheduler_call_mode": "unknown",
+    "scheduler_seconds": null,
+    "first_try_violations": null
+  },
+  "results": {
+    "speed_short": {
+      "ok": true,
+      "seconds": 11.093751800013706,
+      "metrics": {
+        "prompt_tokens": 50,
+        "gen_tokens": 173,
+        "prompt_tps": 19.372036078479994,
+        "gen_tps": 20.209098371076177
+      },
+      "detail": "生成 173 tokens，20.2 tok/s",
+      "content": "大四下學期選課核心在於「畢業門檻」與「未來銜接」。首先，務必仔細核對系上畢業學分規定，確認是否修滿專選、通識及總學分，避免因漏選課程而延畢。其次，若計劃研究所或就業，建議檢視先修課程需求，或選修有助於面試的實務性課程。此外，需留意選課時間衝突問題，大四學生常因實習、考試或論文製作時間與課表衝突，請提前規劃。最後，確認是否需選修「畢業專題」或「實習」學分，並了解相關申請流程。若有資格符合免修某些通識課程，請於選課系統中確認免修狀態，以免重複選課。謹慎規劃，確保順利畢業並為下一階段做準備。"
+    },
+    "speed_long": {
+      "ok": true,
+      "seconds": 17.55704779998632,
+      "metrics": {
+        "prompt_tokens": 4811,
+        "gen_tokens": 2,
+        "prompt_tps": 275.46482183678523,
+        "gen_tps": 13.754590594610951
+      },
+      "detail": "讀入 4811 tokens，275 tok/s，總共 17.6 秒",
+      "content": "6"
+    }
+  }
+}

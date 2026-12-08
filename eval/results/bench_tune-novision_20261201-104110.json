@@ -1,0 +1,63 @@
+{
+  "label": "tune-novision",
+  "time": "2026-12-01T10:41:10",
+  "base_url": "http://127.0.0.1:8080",
+  "server": {
+    "model_path": "E:\\生成式AI期末\\models\\models--ggml-org--Qwen3.6-35B-A3B-GGUF\\snapshots\\52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a\\Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "build_info": "b12859-aa631e031",
+    "modalities": {
+      "vision": false,
+      "video": false,
+      "audio": false
+    },
+    "chat_template_caps": {
+      "supports_object_arguments": true,
+      "supports_parallel_tool_calls": true,
+      "supports_preserve_reasoning": true,
+      "supports_reasoning_effort": false,
+      "supports_string_content": true,
+      "supports_system_role": true,
+      "supports_tool_calls": true,
+      "supports_tools": true,
+      "supports_typed_content": true,
+      "reasoning_effort_levels": [],
+      "reasoning_effort_rejected": []
+    }
+  },
+  "n_ctx": 32768,
+  "verdict": {
+    "thinking_tested": false,
+    "gen_tps": 31.491904094444774,
+    "prompt_tps": 277.5460887462128,
+    "thinking_off_method": null,
+    "scheduler_call_mode": "unknown",
+    "scheduler_seconds": null,
+    "first_try_violations": null
+  },
+  "results": {
+    "speed_short": {
+      "ok": true,
+      "seconds": 6.782820500025991,
+      "metrics": {
+        "prompt_tokens": 50,
+        "gen_tokens": 172,
+        "prompt_tps": 37.0046648080457,
+        "gen_tps": 31.491904094444774
+      },
+      "detail": "生成 172 tokens，31.5 tok/s",
+      "content": "大四下學期選課核心在於「畢業門檻」與「職涯銜接」。首先，務必對照系上規定，確認是否已修滿必修學分及通識核心課程，避免因缺課而延後畢業。其次，若計畫研究所深造，可選修與研究所專業相關的高階課程以奠定基礎；若直接就業，則建議選修提升職場軟實力或實習學分的課程，並留意是否有符合畢業條件的「專題研究」或「實習」學分可供選修。此外，需特別注意選課時間衝突，並預留空間應對可能的課程取消或名額變動。最後，建議提前與導師或系辦確認畢業資格審查流程，確保所有選課皆能順利轉為畢業學分，無縫銜接人生新階段。"
+    },
+    "speed_long": {
+      "ok": true,
+      "seconds": 17.388291399984155,
+      "metrics": {
+        "prompt_tokens": 4811,
+        "gen_tokens": 2,
+        "prompt_tps": 277.5460887462128,
+        "gen_tps": 28.633604398121637
+      },
+      "detail": "讀入 4811 tokens，278 tok/s，總共 17.4 秒",
+      "content": "6"
+    }
+  }
+}

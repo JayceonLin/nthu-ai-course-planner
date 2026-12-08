@@ -1,0 +1,191 @@
+{
+  "id": "P3",
+  "name": "延畢最後一學期",
+  "description": "111 學年度入學，延畢。只剩品質管理、系統模擬兩門必修和 4 學分系選修（延畢依學則第十二條每學期至少 9 學分）。希望課集中在三天，其他時間找工作。",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "entry_year": 111,
+    "target_semester": "11520",
+    "taken": [
+      {
+        "subject_code": "IEEM1010",
+        "title": "工業工程導論",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11110"
+      },
+      {
+        "subject_code": "MATH1010",
+        "title": "微積分一",
+        "credits": 4,
+        "grade": "C+",
+        "passed": true,
+        "semester": "11110"
+      },
+      {
+        "subject_code": "MATH1020",
+        "title": "微積分二",
+        "credits": 4,
+        "grade": "C",
+        "passed": true,
+        "semester": "11120"
+      },
+      {
+        "subject_code": "EECS1001",
+        "title": "計算機程式設計",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11120"
+      },
+      {
+        "subject_code": "IEEM2010",
+        "title": "工程經濟",
+        "credits": 3,
+        "grade": "B-",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "IEEM2300",
+        "title": "工程統計",
+        "credits": 3,
+        "grade": "C+",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "IEEM2201",
+        "title": "作業研究",
+        "credits": 3,
+        "grade": "B-",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "IEEM2400",
+        "title": "生產計畫與管制",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "IEEM3100",
+        "title": "人因工程",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM3600",
+        "title": "最佳化方法",
+        "credits": 3,
+        "grade": "B-",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "IEEM3700",
+        "title": "供應鏈管理",
+        "credits": 3,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "IEEM3800",
+        "title": "資料庫系統",
+        "credits": 3,
+        "grade": "B",
+        "passed": true,
+        "semester": "11410"
+      },
+      {
+        "subject_code": "IEEM3900",
+        "title": "專案管理",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "IEEM3200",
+        "title": "品質管理",
+        "credits": 3,
+        "grade": "D",
+        "passed": false,
+        "semester": "11420"
+      },
+      {
+        "subject_code": "GENE1100",
+        "title": "科技與社會",
+        "credits": 2,
+        "grade": "B",
+        "passed": true,
+        "semester": "11110"
+      },
+      {
+        "subject_code": "GENE1200",
+        "title": "哲學與人生",
+        "credits": 2,
+        "grade": "B+",
+        "passed": true,
+        "semester": "11120"
+      },
+      {
+        "subject_code": "GENE1300",
+        "title": "藝術欣賞",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11210"
+      },
+      {
+        "subject_code": "GENE1500",
+        "title": "環境與永續",
+        "credits": 2,
+        "grade": "B",
+        "passed": true,
+        "semester": "11220"
+      },
+      {
+        "subject_code": "GENE2100",
+        "title": "心理學導論",
+        "credits": 2,
+        "grade": "A",
+        "passed": true,
+        "semester": "11310"
+      },
+      {
+        "subject_code": "GENE2200",
+        "title": "電影與文化",
+        "credits": 2,
+        "grade": "A-",
+        "passed": true,
+        "semester": "11320"
+      },
+      {
+        "subject_code": "MISC0000",
+        "title": "其他已修課程（示範用合計）",
+        "credits": 54,
+        "grade": "P",
+        "passed": true,
+        "semester": "11510"
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "kind": "max_days_per_week",
+      "hard": false,
+      "params": {
+        "n": 3
+      },
+      "source_text": "最後一學期想把課集中在三天，其他時間找工作"
+    }
+  ]
+}

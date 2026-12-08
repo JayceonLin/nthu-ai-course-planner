@@ -1,0 +1,30 @@
+{
+  "id": "P5",
+  "name": "限制很多",
+  "description": "113 學年度入學，大三下。不要早上八點的課、一週最多去學校四天、18–21 學分、一定要修最佳化方法、不要資料探勘，對供應鏈有興趣。限制多但排得出來。",
+  "profile": {
+    "dept": "IEEM",
+    "degree": "學士班",
+    "entry_year": 113,
+    "target_semester": "11520",
+    "taken": [
+      {"subject_code": "IEEM1010", "title": "工業工程導論", "credits": 3, "grade": "A", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1010", "title": "微積分一", "credits": 4, "grade": "A-", "passed": true, "semester": "11310"},
+      {"subject_code": "GENE1100", "title": "科技與社會", "credits": 2, "grade": "A", "passed": true, "semester": "11310"},
+      {"subject_code": "MATH1020", "title": "微積分二", "credits": 4, "grade": "B+", "passed": true, "semester": "11320"},
+      {"subject_code": "EECS1001", "title": "計算機程式設計", "credits": 3, "grade": "A", "passed": true, "semester": "11320"},
+      {"subject_code": "IEEM2010", "title": "工程經濟", "credits": 3, "grade": "A-", "passed": true, "semester": "11410"},
+      {"subject_code": "IEEM2300", "title": "工程統計", "credits": 3, "grade": "B+", "passed": true, "semester": "11410"},
+      {"subject_code": "GENE1200", "title": "哲學與人生", "credits": 2, "grade": "A", "passed": true, "semester": "11410"},
+      {"subject_code": "IEEM2201", "title": "作業研究", "credits": 3, "grade": "A", "passed": true, "semester": "11420"}
+    ]
+  },
+  "constraints": [
+    {"kind": "avoid_slots", "hard": true, "params": {"slots": "M1T1W1R1F1"}, "source_text": "早上八點的課不要"},
+    {"kind": "max_days_per_week", "hard": true, "params": {"n": 4}, "source_text": "一週最多去學校四天"},
+    {"kind": "credit_range", "hard": true, "params": {"min": 18, "max": 21}, "source_text": "這學期要修 18 到 21 學分"},
+    {"kind": "must_include", "hard": true, "params": {"subject_codes": ["IEEM3600"]}, "source_text": "一定要修最佳化方法"},
+    {"kind": "must_exclude", "hard": true, "params": {"subject_codes": ["STAT3100"]}, "source_text": "資料探勘不要"},
+    {"kind": "prefer_topic", "hard": false, "params": {"topic": "供應鏈"}, "source_text": "對供應鏈有興趣"}
+  ]
+}

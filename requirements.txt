@@ -1,0 +1,16 @@
+# 第 1 週（現在就需要）
+pydantic>=2.7
+pyyaml>=6.0
+pytest>=8.0
+openpyxl>=3.1        # 匯入課務組的 Excel 課表
+
+# 第 3 週起：流程控制（呼叫模型只用標準函式庫，不需要 openai 套件）
+langgraph>=1.0
+
+# 第 3 週起：規定檢索、成績單解析
+# 關鍵字檢索是純 Python；向量檢索（bge-m3）才需要 sentence-transformers，沒裝也能跑
+sentence-transformers>=3.0
+pdfplumber>=0.11
+
+# 第 4 週起：介面
+streamlit>=1.40
