@@ -3,7 +3,8 @@
     .\\.venv\\Scripts\\streamlit.exe run app.py
 
 左欄：學生資料、畢業進度、需求（條件標籤）。中欄：三個方案的課表、理由、審查建議。
-右欄：處理流程（每個節點完成就打勾）、和助理調整（對話協調 Agent）。
+右欄：和助理調整（對話協調 Agent，結果頁放在最上面，對話紀錄在固定高度的框裡捲動）、
+處理流程（每個節點完成就打勾）。
 
 介面不自己做判斷，只負責啟動／恢復流程、顯示狀態。流程狀態只放在記憶體（st.session_state），
 關掉程式就清空；成績單不寫入任何檔案。
@@ -68,6 +69,9 @@ CSS = """
 .flow-row .bad{background:#fee2e2;color:#991b1b}
 .flow-row .sub{color:#64748b;font-size:.85rem}
 .review{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:12px 16px;margin-top:8px}
+/* 對話紀錄框：依視窗高度在 260–460px 之間，讓輸入框不用往下捲就看得到（高度由外層的 flex 決定） */
+div:has(> .st-key-chat_log){--chat-h:clamp(260px,calc(100vh - 500px),460px);
+  flex:0 0 var(--chat-h)!important;height:var(--chat-h)!important}
 </style>
 """
 
@@ -163,6 +167,8 @@ def run_stream(inp) -> None:
 
 
 def finish(result: dict) -> None:
+    if ss.stage != "result":
+        ss.scroll_to_top = True   # 剛進結果頁：回到頁面最上面，對話框和課表不用捲動就看得到
     ss.result, ss.stage = result, "result"
     ss.constraints = [Constraint.model_validate(c) for c in result.get("constraints", [])]
     ss.constraints_dirty = False
@@ -557,6 +563,7 @@ def flow_card() -> None:
 
 
 QUICK = ["比較方案 A 和 B", "方案 A 的課如果沒抽到怎麼辦？", "為什麼方案 A 要排這些課？"]
+CHAT_HEIGHT = 420   # 對話紀錄框的高度（像素）；實際高度由 CSS 依視窗高度調整
 
 
 def chat_card() -> None:
@@ -565,14 +572,16 @@ def chat_card() -> None:
         if not ss.chat:
             ss.chat.append({"role": "assistant", "content": "排好了。可以問我某門課的時間、比較方案，"
                                                              "或直接說想怎麼改，例如「週三下午想空出來」。"})
-        for m in ss.chat[-12:]:
-            with st.chat_message(m["role"]):
-                st.markdown(m["content"])
+        # 像聊天室窗：框的高度固定，訊息多了在框裡上下捲動，有新訊息時自動捲到最下面
+        with st.container(height=CHAT_HEIGHT, border=True, key="chat_log", autoscroll=True):
+            for m in ss.chat:
+                with st.chat_message(m["role"]):
+                    st.markdown(m["content"])
         clicked = None
         for q in QUICK:
             if st.button(q, use_container_width=True):
                 clicked = q
-        with st.form("chat", clear_on_submit=True, border=False):
+        with st.form("chat_form", clear_on_submit=True, border=False):   # 不能叫 chat：和 ss.chat 同名會出錯
             a, b = st.columns([3.2, 1.3], vertical_alignment="bottom")
             text = a.text_input("告訴助理想怎麼調整", placeholder="例如：週三下午想空出來", label_visibility="collapsed")
             sent = b.form_submit_button("送出", use_container_width=True)
@@ -626,6 +635,12 @@ with middle:
     else:
         result_middle()
 with right:
-    flow_card()
     if ss.stage == "result" and (ss.result or {}).get("plans"):
-        chat_card()
+        chat_card()        # 排好之後最常用的是對話，放在不用往下捲就看得到的位置
+    flow_card()
+if ss.pop("scroll_to_top", False):
+    # 按「確認，開始排課」時頁面已經往下捲，排好後 Streamlit 會停在原來的位置，這裡捲回最上面
+    st.html("""<script>setTimeout(() => { window.scrollTo(0, 0);
+      for (const e of document.querySelectorAll('*'))
+        if (e.scrollTop > 0 && !e.closest('.st-key-chat_log')) e.scrollTop = 0; }, 150);</script>""",
+            unsafe_allow_javascript=True)
