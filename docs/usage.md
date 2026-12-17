@@ -17,7 +17,7 @@ Python 3.12（3.14 對 PyTorch 等套件的支援還不完整）：
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pytest          # 277 個單元測試，不需要模型
+.\.venv\Scripts\python.exe -m pytest          # 279 個單元測試，不需要模型
 ```
 
 若 `Activate.ps1` 被執行原則擋下，先執行一次 `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`。

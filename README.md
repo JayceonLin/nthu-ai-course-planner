@@ -46,7 +46,7 @@ powershell -ExecutionPolicy Bypass -File scripts\start_server.ps1   # 啟動模�
 | `data/` | 清大開課資料、工工系科目表、教務章則彙輯（原始檔與建好的資料庫、檢索索引） |
 | `eval/` | 測試人物、成績單合成樣本、驗證與消融實驗腳本、[測試清單](eval/最終測試清單.md) |
 | `eval/results/` | 所有測試與實驗的報告和原始數據（[檔案說明](eval/results/README.md)） |
-| `tests/` | 277 個單元測試與介面測試（不需要模型） |
+| `tests/` | 279 個單元測試與介面測試（不需要模型） |
 | `docs/` | [架構](docs/architecture.md)、[測試與驗證](docs/testing.md)、[安裝與使用](docs/usage.md) |
 
 ## 測試結果

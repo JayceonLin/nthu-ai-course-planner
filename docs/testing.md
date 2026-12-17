@@ -46,7 +46,7 @@ P1–P6 用示範資料（`data/demo.db`，虛構課表）；R1 用真實的 `da
 
 ```mermaid
 flowchart LR
-    A["單元測試<br/>pytest 277 個<br/>不需要模型"] --> B["不需要模型的驗證<br/>validate.py<br/>真實資料、錯誤處理、隱私"]
+    A["單元測試<br/>pytest 279 個<br/>不需要模型"] --> B["不需要模型的驗證<br/>validate.py<br/>真實資料、錯誤處理、隱私"]
     B --> C["各 Agent 行為<br/>agent_tests.py<br/>測 → 修 → 再測"]
     C --> D["成績單讀圖<br/>合成樣本＋真實掃描檔"]
     D --> E["伺服器調校<br/>tune_server.py<br/>9 種參數、推理預算、9B"]
@@ -69,7 +69,7 @@ flowchart LR
 
 ## A. 單元測試與不需要模型的驗證
 
-`pytest`：277 個全過（12/1 早上 265 個，測試過程中每修一個問題就補測試）。
+`pytest`：279 個全過（12/1 早上 265 個，測試過程中每修一個問題就補測試；12/14 修正對話協調 Agent 工具回合用完時沒有回答的問題，再補 2 個）。
 
 `eval/validate.py`（報告：`eval/results/validation_20261201-0935.md`）：
 

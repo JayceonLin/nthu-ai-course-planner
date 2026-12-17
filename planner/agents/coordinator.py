@@ -310,6 +310,9 @@ def apply_update(constraints: list[Constraint], args: dict,
     return out + added, notes + more
 
 
+FINAL_NUDGE = "上面的工具結果已經夠了，請不要再查，直接根據這些結果回答我剛剛的問題。"
+
+
 class Coordinator:
     agent = "coordinator"
 
@@ -346,7 +349,7 @@ class Coordinator:
             reply.calls.append(res.info)
             if not res.tool_calls:
                 reply.text = res.content.strip()
-                return reply
+                break
             messages.append({"role": "assistant", "content": res.content or "", "tool_calls": [
                 {**c, "function": {**c["function"], "arguments": json.dumps(c["function"].get("arguments") or {},
                                                                             ensure_ascii=False)}}
@@ -361,6 +364,13 @@ class Coordinator:
                 messages.append({"role": "tool", "tool_call_id": call.get("id", name), "content": result})
             if reply.replan:
                 break
+        if not reply.text and not reply.replan and reply.tool_log:
+            # 12/14 Demo：問「方案 A 的課如果沒抽到怎麼辦？」，模型每門課各查一次替代課，5 回合用完都沒有回話
+            # → 再問一次、這次不給工具，請它根據已經查到的結果直接回答
+            res = self.llm.chat(messages + [{"role": "user", "content": FINAL_NUDGE}], thinking=False,
+                                temperature=self.temperature, max_tokens=1500, agent=self.agent)
+            reply.calls.append(res.info)
+            reply.text = res.content.strip()
         if not reply.text:
             reply.text = "好，我用新的條件重新排課，大約要幾分鐘。" if reply.replan else "我整理好了，有需要再跟我說。"
         return reply

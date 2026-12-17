@@ -156,6 +156,24 @@ def test_chat_update_and_replan(view):
     assert "重新排課" in reply.text
 
 
+def test_chat_answers_after_tool_rounds_run_out(view):
+    """12/14 Demo：每門課各查一次替代課，5 回合都在呼叫工具 → 最後不給工具再問一次。"""
+    looping = [response("", tool_calls=[call("find_alternatives", {"plan": "A", "course": "人因工程"}, i)])
+               for i in range(5)]
+    llm = FakeLLM(looping + [response("人因工程沒抽到的話，可以改修下面這些課。")])
+    reply = Coordinator(llm).chat("方案 A 的課如果沒抽到怎麼辦？", [], view)
+    assert reply.text.startswith("人因工程沒抽到") and not reply.replan
+    assert len(llm.requests) == 6 and "tools" not in llm.requests[-1]
+    assert llm.requests[-1]["messages"][-1]["role"] == "user" and len(reply.calls) == 6
+
+
+def test_chat_empty_answer_after_tool_gets_retried(view):
+    llm = FakeLLM([response("", tool_calls=[call("compare_plans", {"a": "A", "b": "B"})]),
+                   response(""), response("方案 A 週一課比較多。")])
+    reply = Coordinator(llm).chat("比較方案 A 和 B", [], view)
+    assert reply.text == "方案 A 週一課比較多。" and len(llm.requests) == 3
+
+
 def test_apply_update_bad_input():
     cons = [Constraint(kind="free_day", hard=True, params={"day": "F"}, source_text="週五")]
     out, notes = apply_update(cons, {"remove": [5], "make_soft": [1], "add": [{"kind": "亂寫"}]}, None)
