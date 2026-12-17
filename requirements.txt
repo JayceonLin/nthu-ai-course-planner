@@ -13,4 +13,4 @@ sentence-transformers>=3.0
 pdfplumber>=0.11
 
 # 第 4 週起：介面
-streamlit>=1.40
+streamlit>=1.67     # 對話框用到 st.container 的 key、autoscroll 與 st.html 的 JavaScript（1.67 實測可用）
